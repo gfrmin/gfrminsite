@@ -5,7 +5,7 @@ description: "A rule written in a coding agent's instructions is findable, not c
 author: "Guy Freeman"
 drafted_with: claude
 date: 2026-12-01
-draft: true
+draft: false
 categories: [essays, ai, bayesian]
 series: [coding-agents]
 series_order: 8
@@ -24,7 +24,7 @@ I should say who did the work. Claude did: sessions I directed, one holding the 
 
 ## Why the sentence did not bind
 
-For a sentence to bind, four things have to exist besides the sentence: a reading that does not depend on who is reading, a reader other than the party it governs, a test that terminates with an answer, and a refusal. Those are old requirements, Fuller's for law and Rice's for what can be decided, and parts [6](/posts/build-the-court-first/) and [7](/posts/the-third-knock/) have already set both beside a rulebook. I will not argue them again.
+For a sentence to bind, four things have to exist besides the sentence: a reading that does not depend on who is reading, a reader other than the party it governs, a test that terminates with an answer, and a refusal. Those are old requirements, Fuller's for law and Rice's for what can be decided, and parts [6](/posts/build-the-court-first/) and [7](/posts/the-third-knock/) have already set them beside a rulebook. I will not argue them again.
 
 "No information is not bad news" had none of the four where the garmin script was concerned. Nor was the missing ingredient a programming language. The script was a program, and it enforced nothing, because in bash a listing that failed and a listing that came back empty are the same value unless you ask for the exit status. The sentence had no truth condition in that file until the test gave it one: stub the listing to fail, and require status 75.
 
