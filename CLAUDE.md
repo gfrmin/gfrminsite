@@ -284,7 +284,7 @@ Hebrew posts live at `/he/posts/<slug>/` — not `/posts/<slug>/he/`. A recent f
   homepage and `/work/` were re-checked against the regulators' own texts on 5 December 2026:
   HKMA ART, 15 October 2026, whose Annex C concept note on agentic AI already sets out an
   inventory of material agents and a kill switch and says the HKMA is *exploring* an
-  industry-level registry (the discussion paper it promises had not appeared by 4 December);
+  industry-level registry (the discussion paper it promises had not appeared by 5 December; gfrminsite#75 tracks it), and Project SAGE, 2 November 2026, whose four areas include agent identity, "Know Your Agent", verifying an agent's identity and delegated authority;
   MAS Guidelines, 7 October 2026, in force 7 October 2027 in phases: Sections 3 and 4
   (oversight, inventory) from 7 October 2027, Sections 5 and 6 (life-cycle controls,
   including logs and human oversight, para 5.9) by 7 October 2028 (para 1.8). Re-check
