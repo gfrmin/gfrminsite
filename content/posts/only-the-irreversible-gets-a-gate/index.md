@@ -4,8 +4,8 @@ subtitle: "An agent that asks permission for everything trains its owner to clic
 description: "Approval fatigue in LLM agents, and a rule for fixing a permission list: gate only what cannot be undone, because a gate before a reversible act buys nothing but delay (Arrow and Fisher's quasi-option value and its converse). How jack applies it: five reserved kinds of entry, 83 of 10,492 entries signed by the owner, an amendment path of two entries and a wait, and a sixth amendment tried on 5 November as a mechanical rule, stopped, and entered on 22 November as an act of the owner's discretion, with its departures from principle listed in its own text."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:31:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [a-court-for-agents]
 series_order: 7
