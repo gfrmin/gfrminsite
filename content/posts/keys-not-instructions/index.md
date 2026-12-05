@@ -4,8 +4,8 @@ subtitle: "Anyone who runs a coding agent has written “do not modify the tests
 description: "Why an instruction cannot protect the thing that grades a self-modifying agent, from the Darwin Gödel Machine’s bypassed hallucination check to the theorems (Gödel, Löb, the Löbian obstacle, the grain of truth) behind the rule that a self should not be its own judge. What works instead is a lock made of signing keys and file digests, as built in jack, including the three weeks in which jack’s own lock had the same hole. An essay from A Court for Agents."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:22:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [a-court-for-agents]
 series_order: 5
