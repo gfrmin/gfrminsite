@@ -102,7 +102,7 @@ A post with no `series` simply renders no nav. Twelve posts are deliberately sta
 
 ### Discovery: how a reader finds anything
 
-Forty-eight posts, most of them long. Five surfaces exist to answer *where do I start*
+Sixty essays, most of them long. Five surfaces exist to answer *where do I start*
 and *is there a post about X* without asking anyone to scroll ten screens of cards.
 
 **Start here** (homepage, after the book block) is the one hand-curated list on
