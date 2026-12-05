@@ -175,7 +175,7 @@ other = "Read the draft"
 other = "Start here"
 
 [homeStartHereLede]
-other = "Five essays that carry the argument. Not the newest — the ones worth reading first."
+other = "Five essays to begin with, whoever you are. Not the newest: the ones worth reading first."
 
 # --- Projects, split by what a reader can do with them ---------------------
 [projectsUse]
