@@ -4,8 +4,8 @@ subtitle: "We now govern machines by written command and expect obedience. Legal
 description: "Dr Bonham's Case, H. L. A. Hart's three rules about rules and Lon Fuller's eight ways to fail to make law, told as history, and then what each became in jack, a small court built to govern a program that may rewrite itself: a checker that admits or refuses each entry, seals that carry powers, an amendment that has to wait, and a judge the accused cannot touch. And what that law still lacks. An essay from A Court for Agents."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:16:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [a-court-for-agents]
 series_order: 3
