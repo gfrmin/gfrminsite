@@ -4,8 +4,8 @@ subtitle: "No person can read every change a self-improving system makes to itse
 description: "A plain account, for readers with no programming, of how a machine allowed to change itself might be held to account without a human watching every change: jack, a research court with a ledger in ink, sealed powers, bets scored against what happens and a clerk who lists broken promises, with the numbers from its public record and the ways it could still be wrong."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-05
-draft: true
+date: 2026-12-05T03:43:00+05:30
+draft: false
 categories: [essays, ai]
 ---
 
