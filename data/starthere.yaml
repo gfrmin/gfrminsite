@@ -8,14 +8,16 @@
 # is just the posts index again.
 #
 # Order is deliberate: it opens with the piece that actually is the site's front
-# door — "Why We Stopped Using the Mathematics That Works" brought ~4,835 readers
-# from Hacker News, an order of magnitude more than anything else — and then walks
-# a reader who evaluates or governs AI systems for a living from the argument
-# (the founding essay) to the method (signed tests) to the integrity (the
-# retraction) to the measured cost (the predecessor court). Reordered 4 November
-# 2026 when the site was reframed around jack and the book; the Accuracy Paradox
-# pick came out because its headline number was retired by the retrospective that
-# replaced it here. Do not reorder this by date or by pageviews.
+# door, "Why We Stopped Using the Mathematics That Works", which brought ~4,835
+# readers from Hacker News, an order of magnitude more than anything else. The
+# other four were chosen in December 2026, when the site was rewritten for five
+# audiences, so that a first-time reader of any kind finds a door: a plain account
+# of jack for someone with no programming, the scoring idea for the same reader,
+# the lock for a technical reader, and the audit of the court's own tests for
+# anyone who evaluates AI. The buyer cards above carry the specialist paths
+# (engineers, risk teams, researchers). The November 2026 picks (the founding
+# note, the signed tests, the retraction, assize) are one click away in those
+# cards, in /work/ and in the series. Do not reorder this by date or by pageviews.
 #
 # `path` is a Hugo page path and is resolved with site.GetPage — a typo fails the
 # build rather than rendering a dead row. `why` is the reason to read it, in the
@@ -30,27 +32,29 @@
     weighing it against something better, but because ImageNet made a different
     bet pay off and nobody looked back.
 
-- path: /posts/the-science-was-done
+- path: /posts/who-watches-the-machine
   why: >-
-    The argument. An agent allowed to change itself needs a core it cannot
-    reach, an edge it may rewrite, and a score that is rigid everywhere — and
-    nearly every piece of that was proved decades ago. The founding note for
-    jack and the book.
+    If you have never written a line of code. No person can read every change
+    a self-improving machine makes to itself; this is the old answer, a court,
+    told in plain words with the numbers from one working example, and the
+    ways it could still be wrong.
 
-- path: /posts/signed-before-the-code-existed
+- path: /posts/every-suggestion-is-a-bet
   why: >-
-    The method. The acceptance tests were written, hashed and signed before a
-    line of the implementation existed, then handed to a coding agent that could
-    not change them. Pre-registration, made binding.
+    Why you cannot judge an adviser, human or machine, by listening to it, and
+    what you can do instead: make it bet, and score the bet against what
+    happens. Four old results, and how far one court has got with them.
 
-- path: /posts/credence-paper
+- path: /posts/keys-not-instructions
   why: >-
-    The integrity. A one-line ablation beat the agent I had announced a paper
-    about, so the paper never went out and the record of why is here instead.
-    What survived is narrower and better than the claim.
+    For anyone who has written "do not modify the tests" into a prompt. A
+    published self-improving system lost its honesty check to its own agent;
+    the protection that holds is a lock of keys and file digests, not a better
+    sentence.
 
-- path: /posts/assize-at-the-seal
+- path: /posts/a-test-needs-a-strawman
   why: >-
-    The cost. The predecessor court reached its seal and a measured verdict,
-    and it also cost 121 of my repairs in four days. The book begins where
-    this essay ends.
+    For anyone who evaluates AI. A statistically valid test passed my court's
+    forecasts by thirty-one orders of magnitude, and a table that reads
+    nothing passed it too. What the audit found, and the rule that came out of
+    it.

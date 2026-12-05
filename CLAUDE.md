@@ -107,8 +107,10 @@ and *is there a post about X* without asking anyone to scroll ten screens of car
 
 **Start here** (homepage, after the book block) is the one hand-curated list on
 the site — the picks and the reason to read each one live in `data/starthere.yaml`, so the
-whole thing is one file to reorder or rewrite. It opens with
-`why-decision-theory-lost`, which is the site's actual front door: ~4,835 of the
+whole thing is one file to reorder or rewrite. Since December 2026 it is a door for each
+kind of first-time reader (a plain account of jack, the scoring idea, the lock, the audit of
+the court's own tests); the specialist paths live in the homepage buyer cards and `/work/`.
+It opens with `why-decision-theory-lost`, which is the site's actual front door: ~4,835 of the
 7,666 people who have visited since Feb 2026 arrived on it from Hacker News, an
 order of magnitude ahead of anything else. **Do not reorder the rest by pageviews.**
 The research posts below it have under 20 readers each because they are new and
@@ -272,15 +274,21 @@ Hebrew posts live at `/he/posts/<slug>/` — not `/posts/<slug>/he/`. A recent f
   three proofs with their evidence (`.proof-grid`), **Who I work with** — three stacked
   cards, one per buyer (teams shipping LLM systems; banks and insurers under HKMA ART and
   MAS; evaluation and oversight research), each in that buyer's vocabulary with a reading
-  path — the availability box pointing at `/work/`, `/cv/` and `/contact/`, a credentials
+  path (since December 2026, each card's first links are essays written for that buyer:
+  engineers, risk teams, researchers) — the availability box pointing at `/work/`, `/cv/` and `/contact/`, a credentials
   strip, then **the book** (English only, with a status line from `data/book.yaml`, #53),
   start here, and the three latest posts. The series list and the projects grid left the
   English homepage (the Hebrew one keeps the series list: five of its seven posts are one
   series); `/projects/` is one link away. The English homepage also emits the site's one
   `Person` JSON-LD record (`layouts/partials/person-schema.html`). Regulator facts on the
-  homepage and `/work/` (HKMA ART, 15 October 2026, the agentic discussion paper's registry
-  and intervention mechanisms; MAS guidelines, 7 October 2026, in force 7 October 2027)
-  were checked against the regulators' own releases; re-check before restating them.
+  homepage and `/work/` were re-checked against the regulators' own texts on 5 December 2026:
+  HKMA ART, 15 October 2026, whose Annex C concept note on agentic AI already sets out an
+  inventory of material agents and a kill switch and says the HKMA is *exploring* an
+  industry-level registry (the discussion paper it promises had not appeared by 4 December);
+  MAS Guidelines, 7 October 2026, in force 7 October 2027 in phases: Sections 3 and 4
+  (oversight, inventory) from 7 October 2027, Sections 5 and 6 (life-cycle controls,
+  including logs and human oversight, para 5.9) by 7 October 2028 (para 1.8). Re-check
+  before restating them.
 - `/work/` is the selling page: the same three buyers, each with the problem in their
   words, what gets built, one example (only what the CV already says about HSBC), what to
   read, then the work in the field's terms as a table and how an engagement runs. No rates,
