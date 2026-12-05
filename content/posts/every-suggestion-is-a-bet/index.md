@@ -4,8 +4,8 @@ subtitle: "You cannot tell whether an adviser is any good by listening to him, a
 description: "Why advice cannot be judged by reading it and has to be scored against what happens, as weather forecasts are. Four old results, each explained in plain words, and what each became in jack, a court built to judge an AI that may change itself. Its log shows the design half built: thousands of scored bets on outside web pages, a few dozen on the agents' own work, and one outcome source its owner runs. An essay from A Court for Agents."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:13:00+05:30
+draft: false
 categories: [essays, ai, bayesian, decision-theory]
 series: [a-court-for-agents]
 series_order: 2
