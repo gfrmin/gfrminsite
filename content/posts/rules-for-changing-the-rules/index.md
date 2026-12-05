@@ -4,8 +4,8 @@ subtitle: "Model change control assumes a model changes when a team retrains it.
 description: "For model risk, change management and audit teams: why change control built for retrained models misses the rules an LLM agent obeys, and how jack, a one-person research court for agents, puts those rules under control. The amendment path mapped to change advisory, segregation of duties, four eyes and emergency change; the record of amendments A2 to A6; and the sixth, entered as an act of discretion with its departures listed in its own text."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-05
-draft: true
+date: 2026-12-05T03:40:00+05:30
+draft: false
 categories: [essays, ai, policy]
 ---
 
