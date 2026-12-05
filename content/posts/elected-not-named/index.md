@@ -4,8 +4,8 @@ subtitle: "Which model gets which task is usually a line in a configuration file
 description: "For engineers who pick an agent's model from a leaderboard: how to choose by each model's scored record instead, with Hedge when every model's forecasts are scored and EXP3 when only the chosen one's are, written out so that it can be implemented. Then what jack's record shows: no election round has been drawn, every catalogue forecast that names a model names the same one, and an election can only be as good as the score it runs on."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:34:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [a-court-for-agents]
 series_order: 8
