@@ -4,8 +4,8 @@ subtitle: "A statistically valid test of whether my court's forecasts were worth
 description: "jack's value test compared its forecasts with a base rate pooled over six datasets, and passed by thirty-one orders of magnitude. A fixed lookup table passes it too. What an audit of every promotion criterion found (11 sound, 8 narrow, 9 empty), why a valid sequential test can still measure almost nothing, and the rule that came out of it: a criterion names the no-skill systems that must fail it, as a pin names its mutant."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:10:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [coding-agents]
 series_order: 10
