@@ -4,8 +4,8 @@ subtitle: "Every guardrail on an agent refuses a bad action. None of them notice
 description: "Agents stall silently: a task in progress for days, a sub-agent that never reports back, a pull request waiting on a review nobody owes. Why no guardrail can catch this (safety and liveness are different kinds of property), how habeas corpus and the reconcile loop of Kubernetes hold the second kind, and what that became in jack: a stateless clerk of 88 lines, three classes of writ, no grace period, an escalation ladder, and the log's count of late resolutions: 216 of 3,970 in a scheduled stream, and 28 of the 96 about the court's own work. An essay from A Court for Agents."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:19:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [a-court-for-agents]
 series_order: 4
