@@ -4,8 +4,8 @@ subtitle: "An adviser model said a specification was finished at its fourth draf
 description: "If one model writes and a model reviews, how far should either be believed when it says done? One record from jack, a court for a self-modifying agent: a patch to its specification declared finished at draft four, read cold by models from two other families while thirteen more drafts were committed in under five hours, and passed by both only at draft seventeen, with each reader passing a draft that contained a fault the other then found. What the second reader caught, what the readers said of the requests, and what the patch cost the one person who has to read it."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:28:00+05:30
+draft: false
 categories: [essays, ai, decision-theory]
 series: [coding-agents]
 series_order: 11
