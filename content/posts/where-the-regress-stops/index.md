@@ -4,8 +4,8 @@ subtitle: "Every oversight protocol ends at something it trusts: a weaker model,
 description: "AI control trusts a weaker model, debate trusts a human judge, an evaluation trusts its answer key. Agrippa's trilemma says every chain of justification must stop somewhere. The principle the book holds jack to is that none may stop at an authority, with one admitted exception, the owner. The seven stops, the residue of trust at each, a recomputed score for the court's own adviser that no longer beats its base rate, and three stops that do not yet hold as stated. An essay from A Court for Agents."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-04
-draft: true
+date: 2026-12-05T03:25:00+05:30
+draft: false
 categories: [essays, ai, bayesian, decision-theory]
 series: [a-court-for-agents]
 series_order: 6
