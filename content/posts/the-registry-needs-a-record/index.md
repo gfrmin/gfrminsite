@@ -4,8 +4,8 @@ subtitle: "Hong Kong's regulator is exploring a registry of material AI agents, 
 description: "For model risk, compliance and internal audit teams under the HKMA's ART framework and MAS's Guidelines on AI Risk Management: what an inventory or registry entry for an AI agent has to rest on before it can be attested. A signed, hash-chained record attributable to each party; keys with named powers; a replay any party can run, pinned to a head hash held elsewhere; obligations derived from the record, with the late ones counted; and intervention placed where the agent cannot reach it. The worked example is jack, a research system run by one person, with its numbers and its gaps."
 author: "Guy Freeman"
 drafted_with: claude
-date: 2026-12-05
-draft: true
+date: 2026-12-05T03:37:00+05:30
+draft: false
 categories: [essays, ai, policy]
 ---
 
