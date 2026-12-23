@@ -36,7 +36,7 @@ Posts carry `draft: true` until they're ready. Mathematics is written as `\(inli
 
 ## Deployment
 
-Push to `master`; `.github/workflows/publish.yml` builds with Hugo and deploys to GitHub Pages. The custom domain `www.gfrm.in` resolves via Cloudflare, which caches aggressively — a deploy is not visible until the cache is purged.
+Push to `master`; `.github/workflows/publish.yml` builds with Hugo and deploys to GitHub Pages. The custom domain `gfrm.in` (`www.gfrm.in` redirects to it) resolves via Cloudflare, which caches aggressively — a deploy is not visible until the cache is purged.
 
 ## License
 
