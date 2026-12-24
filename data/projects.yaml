@@ -46,14 +46,6 @@
   featured: false
   hero: false
 
-- title: "life-agent"
-  kind: "code"
-  url: "https://github.com/gfrmin/life-agent"
-  description: "The composition root for a personal life-management agent — an assistant that remembers your whole digital life, reasons under uncertainty, and acts across your tools. It reinvents nothing: every capability is wired in as an MCP server, so memory (pkm), the Bayesian governor (credence-pi), the agent runtime (pi-mono), and GTD tasks (jarvis-lite) compose into a single application, leaving the interface a swappable detail. Ask a question and it answers from your own corpus, with citations — and nothing personal ever enters the repo. TypeScript over a polyglot TS/Python/Julia stack."
-  weight: 22
-  featured: true
-  hero: false
-
 - title: "credence-pi"
   kind: "code"
   url: "https://github.com/gfrmin/credence/tree/master/apps/credence-pi"
@@ -64,8 +56,8 @@
 
 - title: "pkm"
   kind: "code"
-  url: "https://github.com/gfrmin/life-agent/tree/master/src/pkm"
-  description: "A content-addressed extraction cache and catalogue for personal knowledge management. It ingests documents, routes each through a format-appropriate extractor — pandoc, docling, unstructured — and writes the results to an append-only content-addressed store indexed by DuckDB. Cache keys are derived deterministically from the input hash and the producer's name, version, and config, so re-running is a no-op and every artifact stays reproducible and reconstructible. Python; the retrieval substrate beneath life-agent, now developed inside the life-agent monorepo as src/pkm."
+  url: "https://github.com/gfrmin/pkm"
+  description: "A content-addressed extraction cache and catalogue for personal knowledge management. It ingests documents, routes each through a format-appropriate extractor — pandoc, docling, unstructured — and writes the results to an append-only content-addressed store indexed by DuckDB. Cache keys are derived deterministically from the input hash and the producer's name, version, and config, so re-running is a no-op and every artifact stays reproducible and reconstructible. Python. The repository is a snapshot from June 2026; later work is private."
   weight: 27
   featured: true
   hero: false
